@@ -1,0 +1,16 @@
+{
+  "name": "masamuscularnode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "imc.js",
+  "scripts": {
+    "dev": "node --watch imc.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

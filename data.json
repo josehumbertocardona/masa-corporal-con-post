@@ -1,0 +1,17 @@
+[
+          {
+                    "nombre": "jose asuncion silva",
+                    "imc": "27.43",
+                    "categoria": "Superior a lo normal"
+          },
+          {
+                    "nombre": "humberto tosi",
+                    "imc": "26.00",
+                    "categoria": "Superior a lo normal"
+          },
+          {
+                    "nombre": "manolo cardona",
+                    "imc": "21.67",
+                    "categoria": "Normal"
+          }
+]
